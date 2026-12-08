@@ -8,18 +8,46 @@
 section { width: 720px; }
 header { width: 270px; }
 
+/* Brand accents: navy for structure, orange for emphasis */
+a { color: #1F3A5F; }
+a:hover { color: #B4501A; }
+header h1 a { color: #1F3A5F; }
+
+/* Sidebar navigation menu */
+.site-nav ul { list-style: none; padding: 0; margin: 18px 0 22px; border-top: 1px solid #e5e5e5; }
+.site-nav li { border-bottom: 1px solid #e5e5e5; }
+.site-nav a { display: block; padding: 9px 4px; font-weight: 600; color: #1F3A5F; text-decoration: none; }
+.site-nav a:hover { background: #f6f8fb; color: #B4501A; }
+.site-nav a.active { color: #B4501A; border-left: 3px solid #D9772B; padding-left: 8px; }
+.site-nav .num { display: inline-block; width: 20px; height: 20px; line-height: 20px; text-align: center;
+  border-radius: 50%; background: #1F3A5F; color: #fff; font-size: 11px; margin-right: 6px; }
+.site-nav a.active .num { background: #D9772B; }
+
+/* Home page: four pillar cards */
+.pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 18px 0 26px; }
+.pillar { border: 1px solid #e1e5ea; border-top: 4px solid #1F3A5F; border-radius: 6px; padding: 14px 16px; background: #fff; }
+.pillar:hover { border-top-color: #D9772B; box-shadow: 0 2px 8px rgba(31,58,95,.08); }
+.pillar h3 { margin: 0 0 6px; font-size: 17px; }
+.pillar h3 a { text-decoration: none; }
+.pillar .tag { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #B4501A; font-weight: 700; margin: 0 0 4px; }
+.pillar p { margin: 0; font-size: 14px; line-height: 1.5; }
+
+/* Buttons for notebook links */
+.btn-row { margin: 14px 0 20px; }
+.btn { display: inline-block; padding: 8px 14px; margin: 0 8px 8px 0; border-radius: 5px; font-weight: 600;
+  font-size: 14px; text-decoration: none; border: 1px solid #1F3A5F; color: #1F3A5F; }
+.btn.primary { background: #1F3A5F; color: #fff; }
+.btn:hover { background: #D9772B; border-color: #D9772B; color: #fff; }
+
+/* Key-result callout */
+.callout { border-left: 4px solid #D9772B; background: #fdf6f0; padding: 12px 16px; border-radius: 4px; margin: 16px 0; }
+
 /* Responsive embeds: full column width, no borders */
-.embed-frame {
-  width: 100%;
-  border: 0;
-  border-radius: 6px;
-  background: #ffffff;
-  display: block;
-  margin: 8px 0 6px;
-}
+.embed-frame { width: 100%; border: 0; border-radius: 6px; background: #ffffff; display: block; margin: 8px 0 6px; }
 .embed-note { font-size: 13px; color: #6a6a6a; margin-top: 0; }
 
 /* On tablets and phones the theme stacks the layout; keep embeds full width */
 @media print, screen and (max-width: 960px) {
   .wrapper, section, header { width: auto; }
+  .pillars { grid-template-columns: 1fr; }
 }

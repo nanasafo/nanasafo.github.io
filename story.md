@@ -4,9 +4,7 @@ title: "Coverage and the Heart: Data Story"
 permalink: /story/
 ---
 
-[Back to home](/) · [Resume](/resume/)
-
-# Coverage and the Heart: Who Medicaid Expansion Reaches, and What It Cannot Fix
+# 4. Data Story: Coverage and the Heart: Who Medicaid Expansion Reaches, and What It Cannot Fix
 
 ### Executive summary
 
@@ -37,4 +35,4 @@ permalink: /story/
 
 ---
 
-**Code and analysis:** [github.com/nanayawosafo/medicaid-cvd-brfss2023](https://github.com/nanayawosafo/medicaid-cvd-brfss2023) · **Ethics essay:** [Coverage Is Not a Cure](https://github.com/nanayawosafo/medicaid-cvd-brfss2023/blob/main/social_justice.md)
+**Behind the story:** [Statistics]({{ '/statistics/' | relative_url }}) · [Machine Learning]({{ '/machine-learning/' | relative_url }}) · [Social Justice essay]({{ '/social-justice/' | relative_url }}) · [Code on GitHub](https://github.com/nanayawosafo/medicaid-cvd-brfss2023)

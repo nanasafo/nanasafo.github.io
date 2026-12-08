@@ -1,0 +1,25 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Wider content column so embedded dashboards have room (theme default is 500px) */
+.wrapper { width: 1060px; }
+section { width: 720px; }
+header { width: 270px; }
+
+/* Responsive embeds: full column width, no borders */
+.embed-frame {
+  width: 100%;
+  border: 0;
+  border-radius: 6px;
+  background: #ffffff;
+  display: block;
+  margin: 8px 0 6px;
+}
+.embed-note { font-size: 13px; color: #6a6a6a; margin-top: 0; }
+
+/* On tablets and phones the theme stacks the layout; keep embeds full width */
+@media print, screen and (max-width: 960px) {
+  .wrapper, section, header { width: auto; }
+}

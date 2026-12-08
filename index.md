@@ -1,4 +1,4 @@
-## Nana Yaw A. Osafo
+## Nana Yaw Osafo
 
 Data scientist and research computing leader with more than 18 years of experience in systems administration, network engineering and database management. 
 As Senior Director of Research Information Systems at Howard University's RCMI Center for Computational Biology and 

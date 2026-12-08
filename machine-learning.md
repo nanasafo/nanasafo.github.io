@@ -10,8 +10,7 @@ permalink: /machine-learning/
 
 <div class="btn-row">
   <a class="btn primary" href="{{ '/notebooks/ml_notebook.html' | relative_url }}">View the notebook (rendered)</a>
-  <a class="btn" href="https://github.com/nanayawosafo/medicaid-cvd-brfss2023/blob/main/notebooks/12_ml_predictive_modeling.ipynb">Open the .ipynb on GitHub</a>
-  <a class="btn" href="https://nbviewer.org/github/nanayawosafo/medicaid-cvd-brfss2023/blob/main/notebooks/12_ml_predictive_modeling.ipynb">nbviewer</a>
+    <a class="btn" href="https://nbviewer.org/github/nanayawosafo/medicaid-cvd-brfss2023/blob/main/notebooks/12_ml_predictive_modeling.ipynb">nbviewer</a>
 </div>
 
 **Language:** Python (scikit-learn, XGBoost, imbalanced-learn, pandas, matplotlib)  

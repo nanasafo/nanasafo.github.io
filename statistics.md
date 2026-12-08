@@ -11,8 +11,7 @@ permalink: /statistics/
 <div class="btn-row">
   <a class="btn primary" href="{{ '/notebooks/statistics_notebook.html' | relative_url }}">View the notebook (rendered)</a>
   <a class="btn" href="https://github.com/nanayawosafo/medicaid-cvd-brfss2023/blob/main/notebooks/11_eda_hypothesis_premodeling.ipynb">Open the .ipynb on GitHub</a>
-  <a class="btn" href="https://nbviewer.org/github/nanayawosafo/medicaid-cvd-brfss2023/blob/main/notebooks/11_eda_hypothesis_premodeling.ipynb">nbviewer</a>
-</div>
+  </div>
 
 **Language:** Python (pandas, NumPy, statsmodels, SciPy, seaborn, matplotlib)  
 **Data:** CDC BRFSS 2023, 425,106 adults, analyzed with survey weights (`_LLCPWT`), strata (`_STSTR`) and clusters (`_PSU`)

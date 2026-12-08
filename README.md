@@ -1,2 +1,2 @@
 # nanasafo.github.io
-Professional portfolio of Nana Yaw A. Osafo: data science, research computing and AI reliability
+Professional portfolio of Nana Yaw A. Osafo: Data Science, Research Computing and AI reliability

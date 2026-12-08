@@ -1,5 +1,7 @@
 ## Nana Yaw Osafo
 
+**[View my Resume / CV](/resume/)**
+
 Data scientist and research computing leader with more than 18 years of experience in systems administration, network engineering and database management. 
 As Senior Director of Research Information Systems at Howard University's RCMI Center for Computational Biology and 
 Bioinformatics, I build and manage the high-performance and cloud infrastructure that powers biomedical research, and 
@@ -11,5 +13,6 @@ I aim to lead data-driven work that makes health systems and AI more reliable an
 
 ### Contact Me
 
+* **Resume:** [View my Resume / CV](/resume/)
 * **Email:** [nanayaw.osafo@bison.howard.edu](mailto:nanayaw.osafo@bison.howard.edu)
 * **LinkedIn:** [linkedin.com/in/nana-yaw-osafo-548bb5432](https://www.linkedin.com/in/nana-yaw-osafo-548bb5432)
